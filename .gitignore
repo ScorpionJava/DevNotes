@@ -1,0 +1,24 @@
+dist/
+DevNotes-v*-win-x64.zip
+
+# Local notes, attachments and backups
+data/
+backups/
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.bak
+
+# Workspace and temporary files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.log
+*.tmp
+.env
+.env.*
